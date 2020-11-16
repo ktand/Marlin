@@ -483,10 +483,10 @@
 
   // If you are using a pre-configured hotend then you can use one of the value sets by uncommenting it
 
-  // SKR V1.4 MK3s
-  #define DEFAULT_Kp 16.50
-  #define DEFAULT_Ki 1.16
-  #define DEFAULT_Kd 58.80
+  // SKR V1.4 MK3s - M303 E0 S210
+  #define DEFAULT_Kp 14.32
+  #define DEFAULT_Ki 0.97
+  #define DEFAULT_Kd 52.88
 
   // MakerGear
   //#define DEFAULT_Kp 7.0
@@ -533,10 +533,10 @@
   //#define MIN_BED_POWER 0
   //#define PID_BED_DEBUG // Sends debug data to the serial port.
 
-  //SKR MK3s V1.4
-  #define DEFAULT_bedKp 28.13
-  #define DEFAULT_bedKi 1.09
-  #define DEFAULT_bedKd 483.07
+  //SKR MK3s V1.4 - M303 E-1 S80
+  #define DEFAULT_bedKp 35.27
+  #define DEFAULT_bedKi 1.45
+  #define DEFAULT_bedKd 572.11
 
   //120V 250W silicone heater into 4mm borosilicate (MendelMax 1.5+)
   //from FOPDT model - kp=.39 Tp=405 Tdead=66, Tc set to 79.2, aggressive factor of .15 (vs .1, 1, 10)
@@ -1209,8 +1209,8 @@
  */
 //#define AUTO_BED_LEVELING_3POINT
 //#define AUTO_BED_LEVELING_LINEAR
-#define AUTO_BED_LEVELING_BILINEAR
-//#define AUTO_BED_LEVELING_UBL
+//#define AUTO_BED_LEVELING_BILINEAR
+#define AUTO_BED_LEVELING_UBL
 //#define MESH_BED_LEVELING
 
 /**
@@ -1288,9 +1288,9 @@
 
   //#define MESH_EDIT_GFX_OVERLAY   // Display a graphics overlay while editing the mesh
 
-  #define MESH_INSET 0              // Set Mesh bounds as an inset region of the bed
-  #define GRID_MAX_POINTS_X  9      // Don't use more than 15 points per axis, implementation limited.
-  #define GRID_MAX_POINTS_Y  9
+  #define MESH_INSET 1              // Set Mesh bounds as an inset region of the bed
+  #define GRID_MAX_POINTS_X  10     // Don't use more than 15 points per axis, implementation limited.
+  #define GRID_MAX_POINTS_Y  10
   
 
   #define UBL_MESH_EDIT_MOVES_Z     // Sophisticated users prefer no movement of nozzle
