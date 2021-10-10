@@ -632,9 +632,9 @@
     114.00, 114.00      \
   }
 #else
-#define DEFAULT_Kp 24.78
-#define DEFAULT_Ki 2.69
-#define DEFAULT_Kd 56.99
+#define DEFAULT_Kp 24.93
+#define DEFAULT_Ki 2.83
+#define DEFAULT_Kd 54.84
 #endif
 #endif // PIDTEMP
 
@@ -673,9 +673,9 @@
 
 // 120V 250W silicone heater into 4mm borosilicate (MendelMax 1.5+)
 // from FOPDT model - kp=.39 Tp=405 Tdead=66, Tc set to 79.2, aggressive factor of .15 (vs .1, 1, 10)
-#define DEFAULT_bedKp 10.00
-#define DEFAULT_bedKi .023
-#define DEFAULT_bedKd 305.4
+#define DEFAULT_bedKp 48.66
+#define DEFAULT_bedKi 2.75
+#define DEFAULT_bedKd 573.53
 
 // FIND YOUR OWN: "M303 E-1 C8 S90" to run autotune on the bed at 90 degreesC for 8 cycles.
 #endif // PIDTEMPBED
@@ -1299,9 +1299,9 @@
  * Example: `M851 Z-5` with a CLEARANCE of 4  =>  9mm from bed to nozzle.
  *     But: `M851 Z+1` with a CLEARANCE of 2  =>  2mm from bed to nozzle.
  */
-#define Z_CLEARANCE_DEPLOY_PROBE 2   // Z Clearance for Deploy/Stow
+#define Z_CLEARANCE_DEPLOY_PROBE 0   // Z Clearance for Deploy/Stow
 #define Z_CLEARANCE_BETWEEN_PROBES 1 // Z Clearance between probe points
-#define Z_CLEARANCE_MULTI_PROBE 0.2  // Z Clearance between multiple probes
+#define Z_CLEARANCE_MULTI_PROBE 0.5  // Z Clearance between multiple probes
 //#define Z_AFTER_PROBING           5 // Z position after probing is done
 
 #define Z_PROBE_LOW_POINT -2 // Farthest distance below the trigger-point to go before stopping
