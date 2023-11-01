@@ -679,9 +679,9 @@
     #define DEFAULT_Ki_LIST {   1.08,   1.08 }
     #define DEFAULT_Kd_LIST { 114.00, 114.00 }
   #else
-    #define DEFAULT_Kp 24.93
-    #define DEFAULT_Ki 2.83
-    #define DEFAULT_Kd 54.84
+    #define DEFAULT_Kp 24.62
+    #define DEFAULT_Ki 2.65
+    #define DEFAULT_Kd 57.12
   #endif
 #endif
 
@@ -764,9 +764,9 @@
 
 // 120V 250W silicone heater into 4mm borosilicate (MendelMax 1.5+)
 // from FOPDT model - kp=.39 Tp=405 Tdead=66, Tc set to 79.2, aggressive factor of .15 (vs .1, 1, 10)
-#define DEFAULT_bedKp 48.66
-#define DEFAULT_bedKi 2.75
-#define DEFAULT_bedKd 573.53
+#define DEFAULT_bedKp 44.15
+#define DEFAULT_bedKi 2.44
+#define DEFAULT_bedKd 532.16
 
 // FIND YOUR OWN: "M303 E-1 C8 S90" to run autotune on the bed at 90 degreesC for 8 cycles.
 #endif // PIDTEMPBED
@@ -1515,7 +1515,7 @@
  */
 #define NOZZLE_TO_PROBE_OFFSET \
   {                            \
-    23, 5, -0.52               \
+    23, 5, -0.65               \
   } // Z -0.54
 
 // Most probes should stay away from the edges of the bed, but
