@@ -89,6 +89,11 @@
 #define Z_ENABLE_PIN                        PD4
 #define Z_CS_PIN                            PD5
 
+#define Z2_STEP_PIN                         PE4
+#define Z2_DIR_PIN                          PE2
+#define Z2_ENABLE_PIN                       PE3
+#define Z2_CS_PIN                           PE5
+
 #define E0_STEP_PIN                         PB5
 #define E0_DIR_PIN                          PB6
 #ifdef ARMED_V1_1
